@@ -17,6 +17,9 @@ on:
       - 'portal/**'
       - '.github/workflows/portal-build-deploy.yaml'
   workflow_dispatch:
+  schedule:
+    - cron: '9 5 * * *'
+      timezone: 'Europe/Oslo'
 
 env:
   READER_TOKEN: ${{ secrets.READER_TOKEN }}
