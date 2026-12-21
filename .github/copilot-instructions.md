@@ -49,6 +49,15 @@ Read README.md before making any changes — it is the single source of truth fo
 - `.github/skills/sedFlyt_NeessiRina/` — Skill that generates a file showing how SED-content is mapped between Neessi-dto, ACL-SED and RINA SED. Input: SED type (e.g. H001).
 - `install-agents.sh` — Creates symlinks from `~/.copilot/agents/` to the agent files above.
 
+## Skills for typed SED work in eux-neessi
+
+When working on typed SEDs from this repository, consult the relevant skill on the `main` branch of `eux-neessi`:
+
+- [`new-typed-sed`](https://github.com/navikt/eux-neessi/blob/main/.github/skills/new-typed-sed/SKILL.md) — For implementing a new typed SED or reply SED (`svarSed`). It points to `restapi/sed/package-info.java` as the authoritative implementation guide.
+- [`refactor-typed-sed`](https://github.com/navikt/eux-neessi/blob/main/.github/skills/refactor-typed-sed/SKILL.md) — For refactoring an existing typed SED.
+
+These are `eux-neessi` skills, not local skills in `eux-architecture`. Read them from the source repository rather than copying them here.
+
 ## EUX platform overview
 
 The platform consists of ~24 repositories under github.com/navikt/, all in the eessibasis team/namespace:
