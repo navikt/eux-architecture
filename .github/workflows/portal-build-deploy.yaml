@@ -82,7 +82,7 @@ jobs:
       # Runtime-only image: copies the standalone output from the Build step above.
       - name: Push docker image to GAR
         if: github.event_name != 'pull_request'
-        uses: nais/docker-build-push@v0
+        uses: nais/docker-build-push@v1
         id: docker-build-push
         with:
           team: eessibasis
