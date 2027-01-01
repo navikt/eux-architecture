@@ -7,6 +7,8 @@ on:
     branches: [main]
   schedule:
     - cron: '22 8 * * 4'
+    - cron: '22 5 * * 2'
+      timezone: 'Europe/Oslo'
   workflow_dispatch:
 
 permissions:
