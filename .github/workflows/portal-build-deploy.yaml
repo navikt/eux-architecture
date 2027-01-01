@@ -40,12 +40,12 @@ jobs:
           fetch-depth: 0
 
       - name: Set up pnpm
-        uses: pnpm/action-setup@v6
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
         with:
           version: 10
 
       - name: Set up Node 22 (with pnpm cache)
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 22
           cache: 'pnpm'
@@ -68,7 +68,7 @@ jobs:
         run: pnpm test
 
       - name: Cache Next.js build
-        uses: actions/cache@v6
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: portal/.next/cache
           key: ${{ runner.os }}-nextjs-${{ hashFiles('portal/pnpm-lock.yaml') }}
@@ -82,7 +82,7 @@ jobs:
       # Runtime-only image: copies the standalone output from the Build step above.
       - name: Push docker image to GAR
         if: github.event_name != 'pull_request'
-        uses: nais/docker-build-push@v1
+        uses: nais/docker-build-push@2cbd64fdee88210aa12d6e871b4672f036a55ee7 # v1
         id: docker-build-push
         with:
           team: eessibasis
@@ -100,7 +100,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: 'Calling deploy action (eessibasis namespace)'
-        uses: nais/deploy/actions/deploy@v3
+        uses: nais/deploy/actions/deploy@427e29c94d911626a023a76f402f6dcae1f840b7 # v3
         env:
           CLUSTER: dev-gcp
           RESOURCE: portal/.nais/nais.yaml
