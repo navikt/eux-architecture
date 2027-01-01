@@ -1,4 +1,8 @@
 version: 2
+registries:
+  eux-parent-pom:
+    type: maven-repository
+    url: https://maven.pkg.github.com/navikt/eux-parent-pom
 updates:
   - package-ecosystem: npm
     directory: /portal
@@ -8,6 +12,11 @@ updates:
       time: "08:00"
       timezone: Europe/Oslo
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 6
+      semver-major-days: 30
+      semver-minor-days: 7
+      semver-patch-days: 4
     versioning-strategy: increase
     commit-message:
       prefix: chore
@@ -45,3 +54,26 @@ updates:
           - "@navikt/*"
         update-types:
           - major
+  - package-ecosystem: maven
+    directory: /portal-core
+    registries:
+      - eux-parent-pom
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 6
+      semver-major-days: 30
+      semver-minor-days: 7
+      semver-patch-days: 4
+    commit-message:
+      prefix: chore
+      include: scope
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 6
+    commit-message:
+      prefix: chore
+      include: scope
