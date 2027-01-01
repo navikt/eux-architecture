@@ -56,7 +56,7 @@ jobs:
 
       - name: Push docker image to GAR
         if: github.event_name != 'pull_request'
-        uses: nais/docker-build-push@v0
+        uses: nais/docker-build-push@2cbd64fdee88210aa12d6e871b4672f036a55ee7 # v1
         id: docker-build-push
         with:
           team: eessibasis
@@ -74,7 +74,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: 'Calling deploy action (eessibasis namespace)'
-        uses: nais/deploy/actions/deploy@v2
+        uses: nais/deploy/actions/deploy@427e29c94d911626a023a76f402f6dcae1f840b7 # v3
         env:
           CLUSTER: dev-gcp
           RESOURCE: portal-core/.nais/nais.yaml
