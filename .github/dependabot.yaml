@@ -8,8 +8,8 @@ updates:
     directory: /portal
     schedule:
       interval: weekly
-      day: monday
-      time: "08:00"
+      day: tuesday
+      time: "04:22"
       timezone: Europe/Oslo
     open-pull-requests-limit: 5
     cooldown:
@@ -60,6 +60,9 @@ updates:
       - eux-parent-pom
     schedule:
       interval: weekly
+      day: tuesday
+      time: "04:22"
+      timezone: Europe/Oslo
     cooldown:
       default-days: 6
       semver-major-days: 30
@@ -72,6 +75,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+      day: tuesday
+      time: "04:22"
+      timezone: Europe/Oslo
     cooldown:
       default-days: 6
     commit-message:
