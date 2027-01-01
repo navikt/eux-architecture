@@ -15,7 +15,7 @@ agents=(
 )
 
 skills=(
-  "jira-ten"
+  "ten-jira-twg"
   "jira-ten-qa"
   "odin-plan"
   "odin-jira"
