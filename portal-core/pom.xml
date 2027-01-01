@@ -11,29 +11,14 @@
     <parent>
         <groupId>no.nav.eux</groupId>
         <artifactId>parent-pom</artifactId>
-        <version>3.0.1</version>
+        <version>3.0.10</version>
     </parent>
-
-    <properties>
-        <lz4-java.version>1.11.4</lz4-java.version>
-    </properties>
 
     <scm>
         <connection>scm:git:https://github.com/navikt/eux-architecture.git</connection>
         <developerConnection>scm:git:https://github.com/navikt/eux-architecture.git</developerConnection>
         <url>https://github.com/navikt/eux-architecture.git</url>
     </scm>
-
-    <dependencyManagement>
-        <dependencies>
-            <!-- Not managed by Spring Boot; kafka-clients brings a vulnerable version (GHSA-mcr4-qmvw-px4g) -->
-            <dependency>
-                <groupId>at.yawk.lz4</groupId>
-                <artifactId>lz4-java</artifactId>
-                <version>${lz4-java.version}</version>
-            </dependency>
-        </dependencies>
-    </dependencyManagement>
 
     <dependencies>
         <!-- Spring -->
